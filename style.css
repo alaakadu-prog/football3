@@ -1,0 +1,70 @@
+body {
+    font-family: Tahoma, Arial;
+    background-color: #f2f6f9;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+}
+
+
+.navbar {
+    background-color: #1e3d59;
+    padding: 10px 0;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #f5c542;
+}
+
+
+
+/* العنوان الرئيسي */
+h1 {
+    background-color: #1e7f5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+
+/* العناوين الفرعية */
+h2 {
+    color: #1e7f5c;
+    border-bottom: 2px solid #1e7f5c;
+    padding-bottom: 5px;
+}
+
+/* الفقرات */
+p {
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+/* الصور */
+img {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
